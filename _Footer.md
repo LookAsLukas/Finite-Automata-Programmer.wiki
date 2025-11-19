@@ -42,3 +42,17 @@
 
 - [Intro To Automata Theory, Languages And Computation, 2ed - Hopcroft, Motwani, Ullman](https://dn790003.ca.archive.org/0/items/Hopcroft_Rajeev_Ullman-ItAtLnC2ed/Intro%20to%20Automata%20Theory%2C%20Languages%20and%20Computation%2C%202ed%20_%20John%20E%20Hopcroft%2C%20Rajeev%20Motwani%2C%20Jeffrey%20D%20Ullman_text.pdf)
 Разделы 2.2–2.4, 4.6 — Томпсон, subset construction, минимизация.
+
+## 4. Отрисовка графа
+- https://tikz.dev/gd-overview
+- https://www.graphviz.org/
+- https://coderivers.org/blog/graphviz-python/
+- https://github.com/pygraphviz/pygraphviz?ysclid=mi5c6muuou859231319
+
+Graphviz — это система визуализации графов, которая автоматически преобразует текстовое описание структуры графа в изображение.
+Граф обычно задаётся в виде набора вершин и рёбер, что позволяет описывать отношения между объектами в компактной форме.
+Python-библиотека `graphviz` служит интерфейсом, передающим это описание внутреннему движку Graphviz.
+Процесс визуализации включает чтение структуры графа, построение абстрактной модели и генерацию формата DOT.
+Движок Graphviz применяет алгоритмы раскладки, определяя координаты вершин и форму рёбер для повышения читаемости.
+Затем структура графа рендерится в различные форматы, такие как PNG, SVG или PDF.
+Такой подход позволяет быстро получать наглядные изображения графов без ручного размещения элементов.
