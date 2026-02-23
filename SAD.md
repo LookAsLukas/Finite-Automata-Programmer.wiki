@@ -1,0 +1,1 @@
+[Software architecture document for project “Finite Automata Programmer”.pdf](https://github.com/user-attachments/files/25501978/Software.architecture.document.for.project.Finite.Automata.Programmer.pdf)
